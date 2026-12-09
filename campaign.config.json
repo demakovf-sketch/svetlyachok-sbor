@@ -1,0 +1,21 @@
+{
+  "payment": {
+    "enabled": false,
+    "bankUrl": "",
+    "qrImage": ""
+  },
+  "organizer": {
+    "name": "Демаков Фёдор Константинович",
+    "phone": "+7 926 652-88-43",
+    "email": "",
+    "siteOwner": ""
+  },
+  "legal": {
+    "additionalTerms": "",
+    "privacyPolicy": ""
+  },
+  "teamPhotos": {
+    "artemiy": "media/artemiy.webp",
+    "fedor": "media/fedor.webp"
+  }
+}
