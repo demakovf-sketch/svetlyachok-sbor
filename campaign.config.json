@@ -2,7 +2,7 @@
   "payment": {
     "enabled": true,
     "bankUrl": "https://finance.ozon.ru/apps/sbp/ozonbankpay/60730d56-59b7-41bb-b7a4-e2491661186e",
-    "qrImage": "media/svetlyachok-qr.png"
+    "qrImage": "media/svetlyachok-qr-emblem.png"
   },
   "organizer": {
     "name": "Демаков Фёдор Константинович",
